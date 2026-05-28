@@ -1,0 +1,15 @@
+{
+    "name": "todolist/api",
+    "autoload": {
+        "psr-4": {
+            "Todolist\\Api\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "VictorRMarcelino",
+            "email": "httpsvictorramos@gmail.com"
+        }
+    ],
+    "require": {}
+}
