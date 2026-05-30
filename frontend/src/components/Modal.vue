@@ -1,10 +1,11 @@
 <script setup lang="ts">
-
-const open = false;
-
 </script>
+
 <template>
-    <div>
-        
-    </div>
+    <section>
+        <div>
+            
+        </div>
+        <slot></slot>
+    </section>
 </template>

@@ -1,7 +1,10 @@
 <?php
 
-namespace api\src\controller;
+namespace src\controller;
 
 class TaskController {
     
+    public function index() {
+        
+    }
 }

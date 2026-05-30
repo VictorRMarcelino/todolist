@@ -1,7 +1,7 @@
 import type { Task } from "@/interfaces/taks";
-import api from "../api";
+import api from "./api";
 
-const index = {
+const todolist = {
     getTasks: async function(): Promise<Task[]> {
         try {
             const response = await api.get('/');
@@ -14,4 +14,4 @@ const index = {
     }
 }
 
-export default index;
+export default todolist;
